@@ -1,11 +1,11 @@
-# 🏪 ShopFlow Platform
+# ShopFlow Platform
 
 [![CI](https://github.com/Kratos0996/shopflow-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Kratos0996/shopflow-platform/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Plataforma de e-commerce con **Arquitectura Hexagonal** (Ports & Adapters) y **Microservicios** orquestados con mensajería asíncrona.
 
-## 🧱 Arquitectura
+## Arquitectura
 
 ```
                    ┌─────────────┐
@@ -33,7 +33,7 @@ Plataforma de e-commerce con **Arquitectura Hexagonal** (Ports & Adapters) y **M
    └────────┘ └────────┘ └────────┘
 ```
 
-## 🚀 Tecnologías
+## Tecnologías
 
 | Capa          | Tecnología                          |
 |---------------|-------------------------------------|
@@ -48,7 +48,7 @@ Plataforma de e-commerce con **Arquitectura Hexagonal** (Ports & Adapters) y **M
 | CI/CD         | GitHub Actions                      |
 | Monitoreo     | OpenTelemetry + Grafana + Prometheus|
 
-## 📦 Servicios
+## Servicios
 
 | Servicio            | Puerto | Descripción                     |
 |---------------------|--------|---------------------------------|
@@ -57,13 +57,13 @@ Plataforma de e-commerce con **Arquitectura Hexagonal** (Ports & Adapters) y **M
 | payment-service     | 3003   | Procesamiento de pagos          |
 | notification-service| 3004   | Notificaciones (email/SMS)      |
 
-## 🛠️ Requisitos
+## Requisitos
 
 - Node.js 20+
 - Docker + Docker Compose
 - PNPM (opcional, para monorepo)
 
-## ⚡ Inicio rápido
+## Inicio rápido
 
 ```bash
 # 1. Clonar
@@ -87,7 +87,7 @@ npx prisma migrate dev
 npm run start:dev
 ```
 
-## 🧪 Tests
+## Tests
 
 ```bash
 # Unitarios
@@ -103,7 +103,7 @@ npm run test:e2e
 npm run test:cov
 ```
 
-## 📐 Principios de Diseño
+## Principios de Diseño
 
 - **Single Responsibility** — Cada servicio tiene una única responsabilidad
 - **Dependency Inversion** — El dominio no depende de infraestructura
@@ -111,7 +111,7 @@ npm run test:cov
 - **Event-Driven** — Comunicación asíncrona entre servicios
 - **CQRS** — Separación de lecturas y escrituras
 
-## 📬 Ejemplo de Flujo: Crear Producto
+## Ejemplo de Flujo: Crear Producto
 
 ```
 POST /api/products
